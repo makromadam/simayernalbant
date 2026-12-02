@@ -345,7 +345,7 @@
   }
 
   /* ===== About — scroll-driven 3D typography tunnel (vanishing point) ===== */
-  .about-tunnel { position: relative; height: 340vh; }
+  .about-tunnel { position: relative; height: 560vh; }
   .about-sticky { position: sticky; top: 0; height: 100vh; overflow: hidden; perspective: 1000px; }
   .about-stage { position: absolute; inset: 0; display: grid; place-items: center; transform-style: preserve-3d; padding: 0 24px; }
   .tunnel-moment { grid-area: 1 / 1; max-width: min(900px, 92vw); margin: 0; text-align: center; opacity: 0; will-change: transform, opacity; backface-visibility: hidden; }
@@ -355,7 +355,7 @@
     background-image: radial-gradient(rgba(255,114,0,.55) 1px, transparent 1.7px);
     background-size: 48px 48px; opacity: .1; animation: about-dots-drift 26s linear infinite; }
   @keyframes about-dots-drift { from { background-position: 0 0; } to { background-position: 120px 90px; } }
-  @media (max-width: 768px) { .about-tunnel { height: 300vh; } }
+  @media (max-width: 768px) { .about-tunnel { height: 500vh; } }
 
   /* Screen-reader / SEO-only text — visually hidden, no layout impact */
   .sr-only { position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; border:0; }
@@ -599,8 +599,10 @@
       <div class="about-dots" aria-hidden="true"></div>
       <div class="about-stage">
         <h2 class="tunnel-moment tunnel-title" data-i18n-html="about.title">Ben Kimim?</h2>
-        <p class="tunnel-moment tunnel-text" data-i18n="about.p1">Ben bir Web Tasarımcısı, Grafik Tasarımcı ve İllüstratörüm. Tasarım, teknoloji ve dijital deneyimin kesişim noktasında çalışıyorum. 2014 yılında Hacettepe Üniversitesi'nden mezun oldum. Öğrenimim sırasında Erasmus programına katıldım ve üçüncü yılımı Belçika'da tamamen Fransızca eğitim veren ESA Saint-Luc'ta geçirdim.</p>
-        <p class="tunnel-moment tunnel-text" data-i18n="about.p2">Kariyerime Marmaris, Türkiye'deki reklam ajanslarında başlayarak görsel iletişim ve üretim konularında güçlü bir temel oluşturdum. Daha sonra serbest çalışmaya yöneldim. Bugün odak noktam etkileşimli web tasarımı, hareket tasarımı ve modern web deneyimleri. Netlik, işlev ve görsel hassasiyeti bir araya getiren kullanıcı odaklı dijital ürünler ile yapay zeka destekli web siteleri tasarlıyorum.</p>
+        <p class="tunnel-moment tunnel-text" data-i18n="about.p1">Grafik tasarım ve illüstrasyon geçmişine sahip bir yapay zeka ürün tasarımcısıyım. Görsel kimliği, kullanıcı deneyimini ve yapay zeka destekli geliştirmeyi bir araya getirerek web siteleri ve web uygulamaları tasarlıyor ve geliştiriyorum.</p>
+        <p class="tunnel-moment tunnel-text" data-i18n="about.p2">Kişilik testlerini kişiselleştirilmiş bir sohbet asistanıyla birleştiren, yapay zeka destekli bir kendini keşif uygulaması olan Benden Bana’nın kurucusuyum. Kullanıcı yolculuğunu tasarladım ve konsepti canlı bir web uygulamasına dönüştürmek için Claude Code’u kullandım.</p>
+        <p class="tunnel-moment tunnel-text" data-i18n="about.p3">2014 yılında Hacettepe Üniversitesi Grafik Tasarım bölümünden mezun oldum. Üçüncü yılımda Erasmus programıyla Belçika’daki ESA Saint-Luc’ta tamamen Fransızca eğitim aldım. Farklı bir dilde ve tasarım kültüründe çalışmak bakış açımı genişletti ve bana yeni yaratıcı ortamlara uyum sağlamayı öğretti.</p>
+        <p class="tunnel-moment tunnel-text" data-i18n="about.p4">Kariyerime Marmaris’teki reklam ajanslarında başladım ve burada görsel iletişim ve üretim alanında sağlam bir temel oluşturdum. Daha sonra bağımsız tasarımcı olarak ajanslarla iş birliği yaptım ve doğrudan müşterilerle çalıştım. Bu deneyim, görsel kimliklerini belirlemekten insanların içlerinde nasıl ilerleyeceğini tasarlamaya kadar, dijital ürünleri nasıl inşa ettiğimi hâlâ şekillendiriyor.</p>
       </div>
     </div>
   </section>
@@ -764,8 +766,10 @@ const translations = {
     "hero.description": "I craft digital worlds where strategy, motion, and visual emotion work as one.",
     "hero.startProject": "Start a Project", "hero.viewExpertise": "View Expertise", "hero.scroll": "Scroll to explore",
     "about.label": "About", "about.title": "Who Am I?",
-    "about.p1": "I am a Web Designer, Graphic Designer, and Illustrator, working at the intersection of design, technology, and digital experience. I graduated from Hacettepe University in 2014. During my studies, I joined the Erasmus program and spent my third year at ESA Saint-Luc in Belgium, studying entirely in French. This experience shaped my design perspective and strengthened my adaptability across different creative cultures.",
-    "about.p2": "I began my career in advertising agencies in Marmaris, Türkiye, building a strong foundation in visual communication and production. I later transitioned into freelance work, collaborating with agencies and direct clients on a wide range of design projects. Today, my focus is interactive web design, motion design and modern web experiences. I design and build user-centered digital products and AI-assisted, code-supported websites that combine clarity, function, and visual precision.",
+    "about.p1": "I’m an AI product designer with a background in graphic design and illustration. I design and build websites and web applications, bringing together visual identity, user experience, and AI-assisted development.",
+    "about.p2": "I’m the founder of Benden Bana, an AI-powered self-discovery app that combines personality assessments with a personalized conversational assistant. I designed the user journey and used Claude Code to turn the concept into a live web application.",
+    "about.p3": "I graduated from Hacettepe University in 2014 with a degree in Graphic Design. During my third year, I studied entirely in French at ESA Saint-Luc in Belgium through the Erasmus program. Working in a different language and design culture broadened my perspective and taught me to adapt to new creative environments.",
+    "about.p4": "I began my career at advertising agencies in Marmaris, where I built a foundation in visual communication and production. I later became an independent designer, collaborating with agencies and working directly with clients. That experience still shapes how I build digital products, from defining their visual identity to designing how people move through them.",
     "folder.eyebrow": "Beyond the work", "folder.caption": "A Few Moments",
     "folder.hintClosed": "Click the folder · or keep scrolling", "folder.hintOpen": "Click a photo to enlarge",
     "appDesign.index": "02", "appDesign.title": "Motion-Based Interfaces",
@@ -792,8 +796,10 @@ const translations = {
     "hero.description": "Stratejinin, hareketin ve görsel duygunun tek bir bütün olarak çalıştığı dijital dünyalar tasarlıyorum.",
     "hero.startProject": "Projeye Başla", "hero.viewExpertise": "Uzmanlığı Gör", "hero.scroll": "Keşfetmek için kaydır",
     "about.label": "Hakkımda", "about.title": "Ben Kimim?",
-    "about.p1": "Ben bir Web Tasarımcısı, Grafik Tasarımcı ve İllüstratörüm. Tasarım, teknoloji ve dijital deneyimin kesişim noktasında çalışıyorum. 2014 yılında Hacettepe Üniversitesi'nden mezun oldum. Öğrenimim sırasında Erasmus programına katıldım ve üçüncü yılımı Belçika'da tamamen Fransızca eğitim veren ESA Saint-Luc'ta geçirdim.",
-    "about.p2": "Kariyerime Marmaris, Türkiye'deki reklam ajanslarında başlayarak görsel iletişim ve üretim konularında güçlü bir temel oluşturdum. Daha sonra serbest çalışmaya yöneldim. Bugün odak noktam etkileşimli web tasarımı, hareket tasarımı ve modern web deneyimleri. Netlik, işlev ve görsel hassasiyeti bir araya getiren kullanıcı odaklı dijital ürünler ile yapay zeka destekli web siteleri tasarlıyorum.",
+    "about.p1": "Grafik tasarım ve illüstrasyon geçmişine sahip bir yapay zeka ürün tasarımcısıyım. Görsel kimliği, kullanıcı deneyimini ve yapay zeka destekli geliştirmeyi bir araya getirerek web siteleri ve web uygulamaları tasarlıyor ve geliştiriyorum.",
+    "about.p2": "Kişilik testlerini kişiselleştirilmiş bir sohbet asistanıyla birleştiren, yapay zeka destekli bir kendini keşif uygulaması olan Benden Bana’nın kurucusuyum. Kullanıcı yolculuğunu tasarladım ve konsepti canlı bir web uygulamasına dönüştürmek için Claude Code’u kullandım.",
+    "about.p3": "2014 yılında Hacettepe Üniversitesi Grafik Tasarım bölümünden mezun oldum. Üçüncü yılımda Erasmus programıyla Belçika’daki ESA Saint-Luc’ta tamamen Fransızca eğitim aldım. Farklı bir dilde ve tasarım kültüründe çalışmak bakış açımı genişletti ve bana yeni yaratıcı ortamlara uyum sağlamayı öğretti.",
+    "about.p4": "Kariyerime Marmaris’teki reklam ajanslarında başladım ve burada görsel iletişim ve üretim alanında sağlam bir temel oluşturdum. Daha sonra bağımsız tasarımcı olarak ajanslarla iş birliği yaptım ve doğrudan müşterilerle çalıştım. Bu deneyim, görsel kimliklerini belirlemekten insanların içlerinde nasıl ilerleyeceğini tasarlamaya kadar, dijital ürünleri nasıl inşa ettiğimi hâlâ şekillendiriyor.",
     "folder.eyebrow": "İşin ötesinde", "folder.caption": "Birkaç An",
     "folder.hintClosed": "Dosyaya tıkla · ya da kaydırmaya devam et", "folder.hintOpen": "Büyütmek için bir fotoğrafa tıkla",
     "appDesign.index": "02", "appDesign.title": "Hareket Tabanlı Arayüzler",
@@ -820,8 +826,10 @@ const translations = {
     "hero.description": "Je crée des mondes numériques où stratégie, mouvement et émotion visuelle ne font qu'un.",
     "hero.startProject": "Démarrer un Projet", "hero.viewExpertise": "Voir l'Expertise", "hero.scroll": "Défiler pour explorer",
     "about.label": "À Propos", "about.title": "Qui Suis-Je ?",
-    "about.p1": "Je suis Designer Web, Designer Graphique et Illustratrice, travaillant à l'intersection du design, de la technologie et de l'expérience numérique. J'ai obtenu mon diplôme de l'Université Hacettepe en 2014. Pendant mes études, j'ai participé au programme Erasmus et passé ma troisième année à l'ESA Saint-Luc en Belgique, en étudiant entièrement en français.",
-    "about.p2": "J'ai commencé ma carrière dans des agences de publicité à Marmaris, en Turquie, me bâtissant de solides fondations en communication visuelle. Aujourd'hui, je me concentre sur le design web interactif, le motion design et les expériences web modernes. Je conçois et développe des produits numériques centrés sur l'utilisateur.",
+    "about.p1": "Je suis designer produit IA, avec un parcours en design graphique et en illustration. Je conçois et développe des sites et des applications web, en réunissant identité visuelle, expérience utilisateur et développement assisté par l’IA.",
+    "about.p2": "Je suis la fondatrice de Benden Bana, une application de découverte de soi propulsée par l’IA qui associe des tests de personnalité à un assistant conversationnel personnalisé. J’ai conçu le parcours utilisateur et utilisé Claude Code pour transformer le concept en une application web en ligne.",
+    "about.p3": "J’ai obtenu mon diplôme en design graphique à l’Université Hacettepe en 2014. En troisième année, j’ai étudié entièrement en français à l’ESA Saint-Luc en Belgique, dans le cadre du programme Erasmus. Travailler dans une autre langue et une autre culture du design a élargi mon regard et m’a appris à m’adapter à de nouveaux environnements créatifs.",
+    "about.p4": "J’ai commencé ma carrière dans des agences de publicité à Marmaris, où j’ai acquis de solides bases en communication visuelle et en production. Je suis ensuite devenue designer indépendante, en collaborant avec des agences et en travaillant directement avec des clients. Cette expérience façonne encore ma manière de construire des produits numériques, de la définition de leur identité visuelle à la conception du parcours de leurs utilisateurs.",
     "folder.eyebrow": "Au-delà du travail", "folder.caption": "Quelques Instants",
     "folder.hintClosed": "Cliquez sur le dossier · ou continuez à défiler", "folder.hintOpen": "Cliquez sur une photo pour agrandir",
     "appDesign.index": "02", "appDesign.title": "Interfaces Basées sur le Mouvement",
@@ -1011,8 +1019,11 @@ if (frameVideos.length && 'IntersectionObserver' in window) {
   if (reduceMotion) return; // CSS collapses the tunnel to a static readable stack
 
   const isIOS = document.documentElement.classList.contains('is-ios');
-  const PEAKS = [0.22, 0.5, 0.78]; // progress where each moment is centred & readable
-  const HALF = 0.24;   // half-width of each moment's window
+  // Evenly spaced peaks: progress where each moment is centred & readable
+  const FIRST = 0.12, LAST = 0.88;
+  const STEP = moments.length > 1 ? (LAST - FIRST) / (moments.length - 1) : 0;
+  const PEAKS = moments.map((_, i) => moments.length > 1 ? FIRST + i * STEP : 0.5);
+  const HALF = moments.length > 1 ? STEP * 0.86 : 0.24; // half-width of each moment's window
   const PLATEAU = 0.34; // |d| under this stays fully readable (no extreme distortion)
   // Shallower depth on iOS keeps the tunnel effect but cuts the perspective
   // overdraw that stalls Apple's mobile compositor on scroll.
