@@ -29,18 +29,18 @@ const translations = eval('(' + tMatch[1] + ')');
 const META = {
   tr: {
     htmlLang: 'tr',
-    title: 'Simay Ernalbant | UX/UI ve Etkileşimli Web Tasarımcısı',
-    description: 'Hareket, 3D ve yeni nesil teknolojiyle tasarlanan sürükleyici web siteleri — UX/UI ve etkileşimli web tasarımcısı Simay Ernalbant.',
-    ogDescription: 'Hareket, 3D ve yeni nesil teknolojiyle tasarlanan sürükleyici web siteleri — UX/UI ve etkileşimli web tasarımcısı Simay Ernalbant.',
+    title: 'Simay Ernalbant | UX/UI &amp; AI Product Designer',
+    description: 'Grafik tasarım ve illüstrasyon geçmişine sahip UX/UI &amp; AI Product Designer Simay Ernalbant’ın portfolyosu. Görsel kimliği, kullanıcı deneyimini ve yapay zekâ destekli geliştirmeyi bir araya getiren web siteleri ve web uygulamaları tasarlıyor ve geliştiriyorum.',
+    ogDescription: 'Grafik tasarım ve illüstrasyon geçmişine sahip UX/UI &amp; AI Product Designer Simay Ernalbant’ın portfolyosu. Görsel kimliği, kullanıcı deneyimini ve yapay zekâ destekli geliştirmeyi bir araya getiren web siteleri ve web uygulamaları tasarlıyor ve geliştiriyorum.',
     url: `${SITE}/tr/`,
     ogLocale: 'tr_TR',
     ogAlternates: ['en_US', 'fr_FR'],
   },
   fr: {
     htmlLang: 'fr',
-    title: 'Simay Ernalbant | Designer UX/UI &amp; Web Interactif',
-    description: "Sites web immersifs créés avec le mouvement, la 3D et les technologies émergentes par Simay Ernalbant, designer UX/UI et web interactif.",
-    ogDescription: "Sites web immersifs créés avec le mouvement, la 3D et les technologies émergentes par Simay Ernalbant, designer UX/UI et web interactif.",
+    title: 'Simay Ernalbant | UX/UI &amp; AI Product Designer',
+    description: "Portfolio de Simay Ernalbant, UX/UI &amp; AI Product Designer avec une formation en design graphique et en illustration. Je conçois et développe des sites web et des applications web qui allient identité visuelle, expérience utilisateur et développement assisté par IA.",
+    ogDescription: "Portfolio de Simay Ernalbant, UX/UI &amp; AI Product Designer avec une formation en design graphique et en illustration. Je conçois et développe des sites web et des applications web qui allient identité visuelle, expérience utilisateur et développement assisté par IA.",
     url: `${SITE}/fr/`,
     ogLocale: 'fr_FR',
     ogAlternates: ['en_US', 'tr_TR'],
@@ -82,19 +82,19 @@ function localize(lang) {
     `lang-toggle lang-pill lang-on px-3 py-0.5 rounded-full font-mono text-[11px] tracking-[.16em]" data-lang="${lang}" aria-pressed="true"`);
 
   // 4) <head> metadata that must differ per route.
-  out = out.replace('<title>Simay Ernalbant | UX/UI &amp; Interactive Web Designer</title>', `<title>${meta.title}</title>`);
+  out = out.replace('<title>Simay Ernalbant | UX/UI &amp; AI Product Designer</title>', `<title>${meta.title}</title>`);
   out = out.replace(
-    '<meta name="description" content="Immersive websites crafted with motion, 3D and emerging technology by Simay Ernalbant, UX/UI and interactive web designer."/>',
+    '<meta name="description" content="Portfolio of Simay Ernalbant, a UX/UI &amp; AI Product Designer with a background in graphic design and illustration. I design and build websites and web apps that combine visual identity, user experience and AI-assisted development."/>',
     `<meta name="description" content="${meta.description}"/>`);
   out = out.replace('<link rel="canonical" href="https://simayernalbant.com/"/>', `<link rel="canonical" href="${meta.url}"/>`);
   out = out.replace('<meta property="og:url" content="https://simayernalbant.com/"/>', `<meta property="og:url" content="${meta.url}"/>`);
-  out = out.replace('<meta property="og:title" content="Simay Ernalbant | UX/UI &amp; Interactive Web Designer"/>', `<meta property="og:title" content="${meta.title}"/>`);
+  out = out.replace('<meta property="og:title" content="Simay Ernalbant | UX/UI &amp; AI Product Designer"/>', `<meta property="og:title" content="${meta.title}"/>`);
   out = out.replace(
-    '<meta property="og:description" content="Immersive websites crafted with motion, 3D and emerging technology by Simay Ernalbant, UX/UI and interactive web designer."/>',
+    '<meta property="og:description" content="Portfolio of Simay Ernalbant, a UX/UI &amp; AI Product Designer with a background in graphic design and illustration. I design and build websites and web apps that combine visual identity, user experience and AI-assisted development."/>',
     `<meta property="og:description" content="${meta.ogDescription}"/>`);
-  out = out.replace('<meta name="twitter:title" content="Simay Ernalbant | UX/UI &amp; Interactive Web Designer"/>', `<meta name="twitter:title" content="${meta.title}"/>`);
+  out = out.replace('<meta name="twitter:title" content="Simay Ernalbant | UX/UI &amp; AI Product Designer"/>', `<meta name="twitter:title" content="${meta.title}"/>`);
   out = out.replace(
-    '<meta name="twitter:description" content="Immersive websites crafted with motion, 3D and emerging technology by Simay Ernalbant, UX/UI and interactive web designer."/>',
+    '<meta name="twitter:description" content="Portfolio of Simay Ernalbant, a UX/UI &amp; AI Product Designer with a background in graphic design and illustration. I design and build websites and web apps that combine visual identity, user experience and AI-assisted development."/>',
     `<meta name="twitter:description" content="${meta.ogDescription}"/>`);
 
   // Open Graph locale block (own locale first, then alternates).
